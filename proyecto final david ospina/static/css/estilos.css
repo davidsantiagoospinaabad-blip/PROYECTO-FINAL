@@ -68,8 +68,13 @@ body {
     text-transform: uppercase;
     letter-spacing: 3px;
     background: linear-gradient(90deg, var(--morado-neon), var(--azul-cyan));
+    
+    
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
+    
+    background-clip: text;
+    
     filter: drop-shadow(0 0 12px rgba(123, 97, 255, 0.5));
 }
 
@@ -245,12 +250,12 @@ h2::after {
 }
 
 .precio-nuevo {
-    color: var(--blanco-puro);
     font-size: 28px;
     font-weight: 800;
     background: linear-gradient(90deg, #fff, var(--morado-neon));
     -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
+    background-clip: text; 
+    -webkit-text-fill-color: transparent
 }
 
 /* 9. CAROUSEL CUSTOM */
